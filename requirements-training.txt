@@ -1,0 +1,1 @@
+transformers>=4.44,<5\ndatasets>=2.20,<4\npeft>=0.12,<1\naccelerate>=0.33,<2\ntorch>=2.3\n
