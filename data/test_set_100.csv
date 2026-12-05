@@ -1,0 +1,101 @@
+id,input_text,expected_acronym,expected_expansion,expected_review,data_type
+1,The committee noted that The procurement proposal received AoN approval after review.,AoN,Acceptance of Necessity,false,synthetic
+2,The committee noted that The equipment GSQR defines required performance characteristics. The statement is included for software testing.,GSQR,General Staff Qualitative Requirements,false,synthetic
+3,The committee noted that The contract includes ToT for domestic manufacturing. No additional facts are implied.,ToT,Transfer of Technology,false,synthetic
+4,The committee noted that The L1 bidder was selected after commercial evaluation.,L1,Lowest evaluated responsive bidder (procurement context),false,synthetic
+5,The committee noted that The tender includes QR for technical equipment specifications. The statement is included for software testing.,QR,Qualitative Requirements (context-dependent),true,synthetic
+6,The committee noted that The department issued an RFP inviting vendor proposals. No additional facts are implied.,RFP,Request for Proposal,false,synthetic
+7,"For this synthetic example, The procurement proposal received AoN approval after review.",AoN,Acceptance of Necessity,false,synthetic
+8,"For this synthetic example, The equipment GSQR defines required performance characteristics. The statement is included for software testing.",GSQR,General Staff Qualitative Requirements,false,synthetic
+9,"For this synthetic example, The contract includes ToT for domestic manufacturing. No additional facts are implied.",ToT,Transfer of Technology,false,synthetic
+10,"For this synthetic example, The L1 bidder was selected after commercial evaluation.",L1,Lowest evaluated responsive bidder (procurement context),false,synthetic
+11,"For this synthetic example, The tender includes QR for technical equipment specifications. The statement is included for software testing.",QR,Qualitative Requirements (context-dependent),true,synthetic
+12,"For this synthetic example, The department issued an RFP inviting vendor proposals. No additional facts are implied.",RFP,Request for Proposal,false,synthetic
+13,The document states that The procurement proposal received AoN approval after review.,AoN,Acceptance of Necessity,false,synthetic
+14,The document states that The equipment GSQR defines required performance characteristics. The statement is included for software testing.,GSQR,General Staff Qualitative Requirements,false,synthetic
+15,The document states that The contract includes ToT for domestic manufacturing. No additional facts are implied.,ToT,Transfer of Technology,false,synthetic
+16,The document states that The L1 bidder was selected after commercial evaluation.,L1,Lowest evaluated responsive bidder (procurement context),false,synthetic
+17,The document states that The tender includes QR for technical equipment specifications. The statement is included for software testing.,QR,Qualitative Requirements (context-dependent),true,synthetic
+18,The document states that The department issued an RFP inviting vendor proposals. No additional facts are implied.,RFP,Request for Proposal,false,synthetic
+19,"During review, The procurement proposal received AoN approval after review.",AoN,Acceptance of Necessity,false,synthetic
+20,"During review, The equipment GSQR defines required performance characteristics. The statement is included for software testing.",GSQR,General Staff Qualitative Requirements,false,synthetic
+21,"During review, The contract includes ToT for domestic manufacturing. No additional facts are implied.",ToT,Transfer of Technology,false,synthetic
+22,"During review, The L1 bidder was selected after commercial evaluation.",L1,Lowest evaluated responsive bidder (procurement context),false,synthetic
+23,"During review, The tender includes QR for technical equipment specifications. The statement is included for software testing.",QR,Qualitative Requirements (context-dependent),true,synthetic
+24,"During review, The department issued an RFP inviting vendor proposals. No additional facts are implied.",RFP,Request for Proposal,false,synthetic
+25,The committee noted that The procurement proposal received AoN approval after review.,AoN,Acceptance of Necessity,false,synthetic
+26,The committee noted that The equipment GSQR defines required performance characteristics. The statement is included for software testing.,GSQR,General Staff Qualitative Requirements,false,synthetic
+27,The committee noted that The contract includes ToT for domestic manufacturing. No additional facts are implied.,ToT,Transfer of Technology,false,synthetic
+28,The committee noted that The L1 bidder was selected after commercial evaluation.,L1,Lowest evaluated responsive bidder (procurement context),false,synthetic
+29,The committee noted that The tender includes QR for technical equipment specifications. The statement is included for software testing.,QR,Qualitative Requirements (context-dependent),true,synthetic
+30,The committee noted that The department issued an RFP inviting vendor proposals. No additional facts are implied.,RFP,Request for Proposal,false,synthetic
+31,"For this synthetic example, The procurement proposal received AoN approval after review.",AoN,Acceptance of Necessity,false,synthetic
+32,"For this synthetic example, The equipment GSQR defines required performance characteristics. The statement is included for software testing.",GSQR,General Staff Qualitative Requirements,false,synthetic
+33,"For this synthetic example, The contract includes ToT for domestic manufacturing. No additional facts are implied.",ToT,Transfer of Technology,false,synthetic
+34,"For this synthetic example, The L1 bidder was selected after commercial evaluation.",L1,Lowest evaluated responsive bidder (procurement context),false,synthetic
+35,"For this synthetic example, The tender includes QR for technical equipment specifications. The statement is included for software testing.",QR,Qualitative Requirements (context-dependent),true,synthetic
+36,"For this synthetic example, The department issued an RFP inviting vendor proposals. No additional facts are implied.",RFP,Request for Proposal,false,synthetic
+37,The document states that The procurement proposal received AoN approval after review.,AoN,Acceptance of Necessity,false,synthetic
+38,The document states that The equipment GSQR defines required performance characteristics. The statement is included for software testing.,GSQR,General Staff Qualitative Requirements,false,synthetic
+39,The document states that The contract includes ToT for domestic manufacturing. No additional facts are implied.,ToT,Transfer of Technology,false,synthetic
+40,The document states that The L1 bidder was selected after commercial evaluation.,L1,Lowest evaluated responsive bidder (procurement context),false,synthetic
+41,The document states that The tender includes QR for technical equipment specifications. The statement is included for software testing.,QR,Qualitative Requirements (context-dependent),true,synthetic
+42,The document states that The department issued an RFP inviting vendor proposals. No additional facts are implied.,RFP,Request for Proposal,false,synthetic
+43,"During review, The procurement proposal received AoN approval after review.",AoN,Acceptance of Necessity,false,synthetic
+44,"During review, The equipment GSQR defines required performance characteristics. The statement is included for software testing.",GSQR,General Staff Qualitative Requirements,false,synthetic
+45,"During review, The contract includes ToT for domestic manufacturing. No additional facts are implied.",ToT,Transfer of Technology,false,synthetic
+46,"During review, The L1 bidder was selected after commercial evaluation.",L1,Lowest evaluated responsive bidder (procurement context),false,synthetic
+47,"During review, The tender includes QR for technical equipment specifications. The statement is included for software testing.",QR,Qualitative Requirements (context-dependent),true,synthetic
+48,"During review, The department issued an RFP inviting vendor proposals. No additional facts are implied.",RFP,Request for Proposal,false,synthetic
+49,The committee noted that The procurement proposal received AoN approval after review.,AoN,Acceptance of Necessity,false,synthetic
+50,The committee noted that The equipment GSQR defines required performance characteristics. The statement is included for software testing.,GSQR,General Staff Qualitative Requirements,false,synthetic
+51,The committee noted that The contract includes ToT for domestic manufacturing. No additional facts are implied.,ToT,Transfer of Technology,false,synthetic
+52,The committee noted that The L1 bidder was selected after commercial evaluation.,L1,Lowest evaluated responsive bidder (procurement context),false,synthetic
+53,The committee noted that The tender includes QR for technical equipment specifications. The statement is included for software testing.,QR,Qualitative Requirements (context-dependent),true,synthetic
+54,The committee noted that The department issued an RFP inviting vendor proposals. No additional facts are implied.,RFP,Request for Proposal,false,synthetic
+55,"For this synthetic example, The procurement proposal received AoN approval after review.",AoN,Acceptance of Necessity,false,synthetic
+56,"For this synthetic example, The equipment GSQR defines required performance characteristics. The statement is included for software testing.",GSQR,General Staff Qualitative Requirements,false,synthetic
+57,"For this synthetic example, The contract includes ToT for domestic manufacturing. No additional facts are implied.",ToT,Transfer of Technology,false,synthetic
+58,"For this synthetic example, The L1 bidder was selected after commercial evaluation.",L1,Lowest evaluated responsive bidder (procurement context),false,synthetic
+59,"For this synthetic example, The tender includes QR for technical equipment specifications. The statement is included for software testing.",QR,Qualitative Requirements (context-dependent),true,synthetic
+60,"For this synthetic example, The department issued an RFP inviting vendor proposals. No additional facts are implied.",RFP,Request for Proposal,false,synthetic
+61,The document states that The procurement proposal received AoN approval after review.,AoN,Acceptance of Necessity,false,synthetic
+62,The document states that The equipment GSQR defines required performance characteristics. The statement is included for software testing.,GSQR,General Staff Qualitative Requirements,false,synthetic
+63,The document states that The contract includes ToT for domestic manufacturing. No additional facts are implied.,ToT,Transfer of Technology,false,synthetic
+64,The document states that The L1 bidder was selected after commercial evaluation.,L1,Lowest evaluated responsive bidder (procurement context),false,synthetic
+65,The document states that The tender includes QR for technical equipment specifications. The statement is included for software testing.,QR,Qualitative Requirements (context-dependent),true,synthetic
+66,The document states that The department issued an RFP inviting vendor proposals. No additional facts are implied.,RFP,Request for Proposal,false,synthetic
+67,"During review, The procurement proposal received AoN approval after review.",AoN,Acceptance of Necessity,false,synthetic
+68,"During review, The equipment GSQR defines required performance characteristics. The statement is included for software testing.",GSQR,General Staff Qualitative Requirements,false,synthetic
+69,"During review, The contract includes ToT for domestic manufacturing. No additional facts are implied.",ToT,Transfer of Technology,false,synthetic
+70,"During review, The L1 bidder was selected after commercial evaluation.",L1,Lowest evaluated responsive bidder (procurement context),false,synthetic
+71,"During review, The tender includes QR for technical equipment specifications. The statement is included for software testing.",QR,Qualitative Requirements (context-dependent),true,synthetic
+72,"During review, The department issued an RFP inviting vendor proposals. No additional facts are implied.",RFP,Request for Proposal,false,synthetic
+73,The committee noted that The procurement proposal received AoN approval after review.,AoN,Acceptance of Necessity,false,synthetic
+74,The committee noted that The equipment GSQR defines required performance characteristics. The statement is included for software testing.,GSQR,General Staff Qualitative Requirements,false,synthetic
+75,The committee noted that The contract includes ToT for domestic manufacturing. No additional facts are implied.,ToT,Transfer of Technology,false,synthetic
+76,The committee noted that The L1 bidder was selected after commercial evaluation.,L1,Lowest evaluated responsive bidder (procurement context),false,synthetic
+77,The committee noted that The tender includes QR for technical equipment specifications. The statement is included for software testing.,QR,Qualitative Requirements (context-dependent),true,synthetic
+78,The committee noted that The department issued an RFP inviting vendor proposals. No additional facts are implied.,RFP,Request for Proposal,false,synthetic
+79,"For this synthetic example, The procurement proposal received AoN approval after review.",AoN,Acceptance of Necessity,false,synthetic
+80,"For this synthetic example, The equipment GSQR defines required performance characteristics. The statement is included for software testing.",GSQR,General Staff Qualitative Requirements,false,synthetic
+81,"For this synthetic example, The contract includes ToT for domestic manufacturing. No additional facts are implied.",ToT,Transfer of Technology,false,synthetic
+82,"For this synthetic example, The L1 bidder was selected after commercial evaluation.",L1,Lowest evaluated responsive bidder (procurement context),false,synthetic
+83,"For this synthetic example, The tender includes QR for technical equipment specifications. The statement is included for software testing.",QR,Qualitative Requirements (context-dependent),true,synthetic
+84,"For this synthetic example, The department issued an RFP inviting vendor proposals. No additional facts are implied.",RFP,Request for Proposal,false,synthetic
+85,The document states that The procurement proposal received AoN approval after review.,AoN,Acceptance of Necessity,false,synthetic
+86,The document states that The equipment GSQR defines required performance characteristics. The statement is included for software testing.,GSQR,General Staff Qualitative Requirements,false,synthetic
+87,The document states that The contract includes ToT for domestic manufacturing. No additional facts are implied.,ToT,Transfer of Technology,false,synthetic
+88,The document states that The L1 bidder was selected after commercial evaluation.,L1,Lowest evaluated responsive bidder (procurement context),false,synthetic
+89,The document states that The tender includes QR for technical equipment specifications. The statement is included for software testing.,QR,Qualitative Requirements (context-dependent),true,synthetic
+90,The document states that The department issued an RFP inviting vendor proposals. No additional facts are implied.,RFP,Request for Proposal,false,synthetic
+91,"During review, The procurement proposal received AoN approval after review.",AoN,Acceptance of Necessity,false,synthetic
+92,"During review, The equipment GSQR defines required performance characteristics. The statement is included for software testing.",GSQR,General Staff Qualitative Requirements,false,synthetic
+93,"During review, The contract includes ToT for domestic manufacturing. No additional facts are implied.",ToT,Transfer of Technology,false,synthetic
+94,"During review, The L1 bidder was selected after commercial evaluation.",L1,Lowest evaluated responsive bidder (procurement context),false,synthetic
+95,"During review, The tender includes QR for technical equipment specifications. The statement is included for software testing.",QR,Qualitative Requirements (context-dependent),true,synthetic
+96,"During review, The department issued an RFP inviting vendor proposals. No additional facts are implied.",RFP,Request for Proposal,false,synthetic
+97,The committee noted that The procurement proposal received AoN approval after review.,AoN,Acceptance of Necessity,false,synthetic
+98,The committee noted that The equipment GSQR defines required performance characteristics. The statement is included for software testing.,GSQR,General Staff Qualitative Requirements,false,synthetic
+99,The committee noted that The contract includes ToT for domestic manufacturing. No additional facts are implied.,ToT,Transfer of Technology,false,synthetic
+100,The committee noted that The L1 bidder was selected after commercial evaluation.,L1,Lowest evaluated responsive bidder (procurement context),false,synthetic

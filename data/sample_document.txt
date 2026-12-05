@@ -1,0 +1,8 @@
+SYNTHETIC EXAMPLE — NOT AN OFFICIAL GOVERNMENT DOCUMENT.
+The procurement committee reviewed a proposal for a communications support system.
+The Acceptance of Necessity (AoN) was recorded after the requirement was examined.
+The General Staff Qualitative Requirements (GSQR) describe performance requirements.
+The Request for Proposal (RFP) will invite eligible vendors to submit bids.
+The selected vendor is expected to provide Transfer of Technology (ToT).
+The L1 bidder will be identified after technical and commercial evaluation.
+This fictional sample is only for testing the software workflow.
